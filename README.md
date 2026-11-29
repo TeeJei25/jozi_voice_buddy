@@ -22,7 +22,7 @@ Jozi Buddy listens through your microphone and talks back through your speakers 
 ## Setup
 
 ```bash
-git clone https://github.com/TeeJei25/jozi-voice-buddy.git
+git clone https://github.com/TeeJei25/jozi_voice_buddy.git
 cd jozi-voice-buddy
 
 python -m venv .venv
