@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jozi Buddy | Voice AI Agent</title>
+<meta name="description" content="Jozi Buddy is a real-time voice AI agent powered by Amazon Nova Sonic and Strands Bidi Agents.">
+<style>
+  :root { --bg:#120a24; --fg:#fdf6ec; --muted:#d9cfe6; --amber:#ffb347; --purple:#5b2a86; --card:rgba(255,255,255,.08); }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
+  a { color:var(--amber); }
+  :focus-visible { outline:3px solid var(--amber); outline-offset:3px; border-radius:6px; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  header.hero { background:linear-gradient(135deg,#3b1560 0%,#7a2f6b 55%,#c8761f 100%); padding:96px 0 80px; text-align:center; }
+  h1 { font-size:clamp(2.6rem,8vw,4.5rem); margin:0 0 12px; letter-spacing:-.02em; }
+  .tagline { font-size:clamp(1.05rem,2.6vw,1.35rem); max-width:640px; margin:0 auto 32px; color:#fff; }
+  .btn { display:inline-block; background:var(--amber); color:#1a0d00; padding:14px 28px; border-radius:999px; font-weight:700; text-decoration:none; }
+  .btn:hover { filter:brightness(1.08); }
+  section { padding:56px 0 0; }
+  h2 { font-size:1.6rem; margin:0 0 20px; }
+  .cards { display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); }
+  .card { background:var(--card); border:1px solid rgba(255,255,255,.14); border-radius:16px; padding:22px; }
+  .card h3 { margin:0 0 8px; color:var(--amber); }
+  .card p { margin:0; color:var(--muted); }
+  pre { background:#0b0618; border:1px solid rgba(255,255,255,.14); border-radius:12px; padding:18px; overflow-x:auto; color:#f3e9ff; }
+  ul.stack { display:flex; flex-wrap:wrap; gap:10px; list-style:none; padding:0; margin:0; }
+  ul.stack li { background:var(--card); border:1px solid rgba(255,255,255,.14); padding:8px 16px; border-radius:999px; }
+  footer { padding:56px 0 48px; text-align:center; color:var(--muted); }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>Jozi Buddy</h1>
+    <p class="tagline">A voice AI agent powered by Amazon Nova Sonic and Strands Bidi Agents. Talk to it, and it talks back in near real time.</p>
+    <a class="btn" href="https://github.com/TeeJei25/jozi-voice-buddy">View the code on GitHub</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section aria-labelledby="features">
+    <h2 id="features">Features</h2>
+    <div class="cards">
+      <article class="card"><h3>Real-time voice</h3><p>Speech in, speech out, with interruption support so conversations feel natural.</p></article>
+      <article class="card"><h3>Powered by Nova Sonic</h3><p>Amazon's speech-to-speech model on Bedrock handles listening and speaking in one step.</p></article>
+      <article class="card"><h3>Built with Kiro</h3><p>Designed and written with the Kiro IDE as a pair-programmer.</p></article>
+    </div>
+  </section>
+
+  <section aria-labelledby="run">
+    <h2 id="run">How to run it locally</h2>
+    <pre><code>git clone https://github.com/TeeJei25/jozi-voice-buddy.git
+cd jozi-voice-buddy
+python -m venv .venv
+# Windows: .\.venv\Scripts\Activate.ps1
+# macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+aws configure        # region: us-east-1
+python voice_agent.py</code></pre>
+    <p>Enable Amazon Nova Sonic under Bedrock → Model access in <code>us-east-1</code> first. Press Ctrl+C to end the chat.</p>
+  </section>
+
+  <section aria-labelledby="stack">
+    <h2 id="stack">Tech stack</h2>
+    <ul class="stack">
+      <li>Python</li><li>Strands Agents</li><li>Amazon Nova Sonic</li><li>Kiro IDE</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>Built for AWS Community Day Johannesburg.</p>
+</footer>
+</body>
+</html>
